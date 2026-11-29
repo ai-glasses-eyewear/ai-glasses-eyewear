@@ -1,0 +1,14 @@
+{
+  "title": "AI Glasses Open Database",
+  "upload_type": "dataset",
+  "license": "CC-BY-4.0",
+  "description": "Open, cited, machine-readable dataset of AI glasses and smart glasses: display, camera, weight, battery, price and prescription option. Manufacturer specifications are separated from independent tests; unverified values are null; no values are invented. Maintained in Zürich, Switzerland.",
+  "creators": [
+    { "name": "AI Eyewear Schweiz (Even Realities Partner Zürich)" }
+  ],
+  "keywords": ["AI glasses", "smart glasses", "AR glasses", "wearables", "open data", "Switzerland"],
+  "related_identifiers": [
+    { "identifier": "https://ai-eyewear.ch/datenbank/", "relation": "isDescribedBy" },
+    { "identifier": "https://ai-eyewear.ch/", "relation": "isReferencedBy" }
+  ]
+}
