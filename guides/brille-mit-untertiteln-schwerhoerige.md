@@ -20,15 +20,15 @@ Mikrofone nehmen Sprache auf, ein Dienst wandelt sie in Text um, der Text ersche
 
 ## Was unabhängige Tests gefunden haben
 
-**Im Alltag, Schweiz.** [Pro Audito Schweiz](https://pro-audito.ch/news/fuer-sie-getestet-die-untertitel-brille/) hat im Dezember 2025 eine kamerafreie Untertitel-Brille ausprobiert. Zu zweit funktionierte sie, sogar mit Schweizerdeutsch, das als Hochdeutsch erschien. Zwei Schwächen fielen auf: Auch die eigene Stimme wurde mitgeschrieben, und bei vielen Sprechenden mischten sich die Sätze. Geholfen hat, das Mikrofon auf das Handy umzustellen und es der anderen Person zu geben. Das Fazit: im Alltag eine grosse Hilfe, in Gruppen und im Lärm noch begrenzt.
+**Im Alltag, Schweiz.** Pro Audito Schweiz hat im Dezember 2025 eine kamerafreie Untertitel-Brille ausprobiert. Zu zweit funktionierte sie, sogar mit Schweizerdeutsch, das als Hochdeutsch erschien. Zwei Schwächen fielen auf: Auch die eigene Stimme wurde mitgeschrieben, und bei vielen Sprechenden mischten sich die Sätze. Geholfen hat, das Mikrofon auf das Handy umzustellen und es der anderen Person zu geben. Das Fazit: im Alltag eine grosse Hilfe, in Gruppen und im Lärm noch begrenzt.
 
-**Im Labor.** Eine [Studie in Frontiers in Neurology](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1635699/full) verglich 2025 vier Systeme, darunter das Vorgängermodell Even G1. Ganze Sätze in ruhiger Umgebung wurden zu 77 bis 100 Prozent erkannt. Bei einzelnen einsilbigen Wörtern waren es nur 20 bis 45 Prozent. Die Technik braucht also Zusammenhang. Ein einzelnes «Wann?» oder «Nein» geht eher verloren als ein ganzer Satz. Für die Even G2 haben wir keine vergleichbare Labormessung gefunden.
+**Im Labor.** Eine Studie in Frontiers in Neurology verglich 2025 vier Systeme, darunter das Vorgängermodell Even G1. Ganze Sätze in ruhiger Umgebung wurden zu 77 bis 100 Prozent erkannt. Bei einzelnen einsilbigen Wörtern waren es nur 20 bis 45 Prozent. Die Technik braucht also Zusammenhang. Ein einzelnes «Wann?» oder «Nein» geht eher verloren als ein ganzer Satz. Für die Even G2 haben wir keine vergleichbare Labormessung gefunden.
 
-**Im Theater.** Das [Theater Stadelhofen in Zürich](https://hoerbehindert.ch/news/untertitel-sichtbar-machen-23888.html) hat Untertitel-Brillen mit schwerhörigen und gehörlosen Personen getestet. Die Rückmeldungen gingen auseinander, das Projekt läuft weiter.
+**Im Theater.** Das Theater Stadelhofen in Zürich hat Untertitel-Brillen mit schwerhörigen und gehörlosen Personen getestet. Die Rückmeldungen gingen auseinander, das Projekt läuft weiter.
 
 ## Checkliste für den Kauf
 
-1. **Sprache.** Ist die Sprache aufgeführt, die Ihre Familie spricht? Bei der Even G2 steht «German (Switzerland)» in der [offiziellen Sprachliste](https://support.evenrealities.com/hc/en-us/articles/13755354799247-Language-Support). Dialekte nennt der Hersteller nicht einzeln.
+1. **Sprache.** Ist die Sprache aufgeführt, die Ihre Familie spricht? Bei der Even G2 steht «German (Switzerland)» in der offiziellen Sprachliste. Dialekte nennt der Hersteller nicht einzeln.
 2. **Mikrofon.** Lässt sich auf das Handy umschalten? Das half im Schweizer Praxistest am meisten.
 3. **Sehstärke.** Wer eine Brille braucht, braucht auch die Untertitel-Brille mit Korrektur. Fragen Sie nach Gleitsicht und nach dem Gesamtpreis.
 4. **Zusammen mit Hörgeräten.** Setzen Sie die Brille mit den eigenen Geräten hinter dem Ohr auf und tragen Sie sie mindestens zehn Minuten.

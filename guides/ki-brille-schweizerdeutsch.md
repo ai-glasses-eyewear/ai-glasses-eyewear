@@ -2,14 +2,14 @@
 
 **Kurze Antwort:** Die Even G2 von Even Realities führt «German (Switzerland)» offiziell als gesprochene Sprache – für Live-Untertitel und als Ausgangssprache der Übersetzung. Der angezeigte Text ist immer Hochdeutsch oder eine andere Schriftsprache, nie Mundart. Wie gut Ihr eigener Dialekt erkannt wird, zeigt nur ein Test mit Ihrer eigenen Stimme.
 
-*Geprüft am 14. Dezember 2026 anhand der unten verlinkten Quellen. Offenlegung: Dieses Projekt wird von AI Eyewear in Zürich gepflegt, einem autorisierten Händler der Even G2. Text mit KI-Unterstützung verfasst.*
+*Geprüft am 14. Dezember 2026 anhand der unten genannten Quellen. Offenlegung: Dieses Projekt wird von AI Eyewear in Zürich gepflegt, einem autorisierten Händler der Even G2. Text mit KI-Unterstützung verfasst.*
 
 ![Zwei Personen im Gespräch, im Sichtfeld erscheint grüner Text](https://ai-eyewear.ch/assets/partner/er-hud-gespraech.jpg)
 *Herstellerbild: Notizen im Sichtfeld während eines Gesprächs. Den Text sieht nur, wer die Brille trägt. Bild: © Even Realities, nicht Teil der CC-BY-Lizenz.*
 
 ## Was der Hersteller offiziell angibt
 
-Even Realities veröffentlicht eine [Liste der unterstützten Sprachen](https://support.evenrealities.com/hc/en-us/articles/13755354799247-Language-Support). Für die Schweiz sind diese Zeilen wichtig:
+Even Realities veröffentlicht eine Liste der unterstützten Sprachen. Für die Schweiz sind diese Zeilen wichtig:
 
 | Funktion | «German (Switzerland)» | Was das heisst |
 |---|---|---|
@@ -24,9 +24,9 @@ Eine Einschränkung gehört dazu: Der Hersteller schreibt «German (Switzerland)
 
 ## Was unabhängige Quellen zeigen
 
-**Pro Audito Schweiz** hat im Dezember 2025 [eine Untertitel-Brille getestet](https://pro-audito.ch/news/fuer-sie-getestet-die-untertitel-brille/): 43 Gramm, ohne Kamera. Der Bericht nennt das Modell im Text nicht, es ist also kein Test der Even G2. Die Organisation hält fest, dass die Brille Schweizerdeutsch versteht und auf Hochdeutsch aufschreibt; das funktioniere «schon relativ gut». Im Zweiergespräch klappte es. Sobald viele Personen durcheinanderredeten, war die Mitschrift unbrauchbar.
+**Pro Audito Schweiz** hat im Dezember 2025 eine Untertitel-Brille getestet: 43 Gramm, ohne Kamera. Der Bericht nennt das Modell im Text nicht, es ist also kein Test der Even G2. Die Organisation hält fest, dass die Brille Schweizerdeutsch versteht und auf Hochdeutsch aufschreibt; das funktioniere «schon relativ gut». Im Zweiergespräch klappte es. Sobald viele Personen durcheinanderredeten, war die Mitschrift unbrauchbar.
 
-**Die Forschung** erklärt, warum das Resultat schwankt. Mundart hat keine einheitliche Schreibweise, deshalb ist die Mitschrift in Wahrheit eine Übersetzung ins Hochdeutsche. [Eine Arbeit mit 300 Stunden Schweizer Radio und Fernsehen](https://arxiv.org/abs/2506.08836) erreichte mit dem besten angepassten Modell eine Wortfehlerrate von 17,1 Prozent. Dieses Modell steckt nicht in der Brille, gibt aber eine Grössenordnung: Den Sinn versteht man meist, Wort für Wort stimmt es nicht.
+**Die Forschung** erklärt, warum das Resultat schwankt. Mundart hat keine einheitliche Schreibweise, deshalb ist die Mitschrift in Wahrheit eine Übersetzung ins Hochdeutsche. Eine Arbeit mit 300 Stunden Schweizer Radio und Fernsehen erreichte mit dem besten angepassten Modell eine Wortfehlerrate von 17,1 Prozent. Dieses Modell steckt nicht in der Brille, gibt aber eine Grössenordnung: Den Sinn versteht man meist, Wort für Wort stimmt es nicht.
 
 ## So stellen Sie die Brille richtig ein
 
@@ -61,7 +61,7 @@ Nein. Die Ausgabe ist Hochdeutsch oder die gewählte Fremdsprache.
 Conversate braucht laut Hersteller eine Internetverbindung über das Handy.
 
 **Muss ich mein Gegenüber informieren?**
-Ja, das sollten Sie. Der [Eidgenössische Datenschutzbeauftragte](https://www.edoeb.admin.ch/de/wearables) schreibt, Nutzerinnen und Nutzer sollten sicherstellen, dass Dritte informiert und einverstanden sind. Conversate speichert das Transkript in der App.
+Ja, das sollten Sie. Der Eidgenössische Datenschutzbeauftragte schreibt, Nutzerinnen und Nutzer sollten sicherstellen, dass Dritte informiert und einverstanden sind. Conversate speichert das Transkript in der App.
 
 **Was kostet die Even G2 in der Schweiz?**
 Ab CHF 699 mit Lade-Etui, ohne Sehstärke. Korrekturgläser kosten zusätzlich.

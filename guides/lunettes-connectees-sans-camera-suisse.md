@@ -20,23 +20,23 @@
 | Verres correcteurs | Oui | Oui, unifocaux et progressifs |
 | Prix de départ | CHF 359 | CHF 699 |
 
-Sources : [Digitec, 24 septembre 2026](https://www.digitec.ch/de/page/brillen-ohne-kamera-und-ki-fuer-die-hosentasche-das-zeigt-meta-auf-der-connect-43910) (en allemand) et [Even Realities](https://www.evenrealities.com/fr-CH/smart-glasses).
+Sources : Digitec, 24 septembre 2026 (en allemand) et Even Realities.
 
 ## Trois situations en Suisse romande
 
-**Une séance avec des collègues alémaniques.** C'est là que l'affichage prend son sens. Les Even G2 acceptent « German (Switzerland) » comme langue parlée et affichent la traduction en français. Le fabricant [publie la liste des langues](https://support.evenrealities.com/hc/en-us/articles/13755354799247-Language-Support). Il ne parle pas de dialectes et n'annonce aucun taux de réussite : faites l'essai avec un vrai Bernois ou une vraie Zurichoise avant de vous y fier. Avec ce réglage, la traduction ne fonctionne que dans un sens.
+**Une séance avec des collègues alémaniques.** C'est là que l'affichage prend son sens. Les Even G2 acceptent « German (Switzerland) » comme langue parlée et affichent la traduction en français. Le fabricant publie la liste des langues. Il ne parle pas de dialectes et n'annonce aucun taux de réussite : faites l'essai avec un vrai Bernois ou une vraie Zurichoise avant de vous y fier. Avec ce réglage, la traduction ne fonctionne que dans un sens.
 
 **Un trajet en train.** Pour écouter un livre audio en gardant les oreilles libres, des lunettes audio conviennent mieux, et elles coûtent deux fois moins cher.
 
-**Un repas de famille avec une personne malentendante.** Les sous-titres peuvent aider dans une conversation à deux. [Pro Audito Suisse](https://pro-audito.ch/news/fuer-sie-getestet-die-untertitel-brille/) a testé des lunettes à sous-titres et constate que les conversations de groupe posent encore problème. Aucune de ces lunettes ne remplace un appareil auditif ni l'avis d'un spécialiste.
+**Un repas de famille avec une personne malentendante.** Les sous-titres peuvent aider dans une conversation à deux. Pro Audito Suisse a testé des lunettes à sous-titres et constate que les conversations de groupe posent encore problème. Aucune de ces lunettes ne remplace un appareil auditif ni l'avis d'un spécialiste.
 
 ## Sans caméra, faut-il quand même prévenir ?
 
-Oui. Ces lunettes ont des microphones. Le [Préposé fédéral à la protection des données](https://www.edoeb.admin.ch/fr/objets-connectes) demande que les personnes concernées soient informées et d'accord. Les Even G2 conservent la transcription dans l'application. Une phrase suffit : « Mes lunettes affichent des sous-titres, elles n'ont pas de caméra, la transcription reste dans mon application. Cela vous convient ? »
+Oui. Ces lunettes ont des microphones. Le Préposé fédéral à la protection des données demande que les personnes concernées soient informées et d'accord. Les Even G2 conservent la transcription dans l'application. Une phrase suffit : « Mes lunettes affichent des sous-titres, elles n'ont pas de caméra, la transcription reste dans mon application. Cela vous convient ? »
 
 ## Ce que les tests reprochent aux Even G2
 
-Nous les vendons, autant le dire clairement. [Engadget](https://www.engadget.com/2288658/even-realities-g2-smart-glasses-review) juge les commandes tactiles capricieuses. [TechRadar](https://www.techradar.com/computing/virtual-reality-augmented-reality/even-realities-g2-review) fait le même constat. L'affichage est monochrome, en vert. La traduction et les sous-titres exigent un téléphone connecté à Internet.
+Nous les vendons, autant le dire clairement. Engadget juge les commandes tactiles capricieuses. TechRadar fait le même constat. L'affichage est monochrome, en vert. La traduction et les sous-titres exigent un téléphone connecté à Internet.
 
 ## Le budget réel avec des verres à votre vue
 

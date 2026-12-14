@@ -29,14 +29,14 @@ VAT and delivery within Switzerland and Liechtenstein are included. You can pay 
 - IP65 against dust and splashing water, so not for swimming
 - Prescription from −12 to +12 dioptres
 
-Source: [Even Realities](https://www.evenrealities.com/en-CH/smart-glasses). These are the manufacturer's figures, not our measurements.
+Source: Even Realities. These are the manufacturer's figures, not our measurements.
 
 ## What reviewers like and dislike
 
 | Publication | Positive | Negative |
 |---|---|---|
-| [Engadget](https://www.engadget.com/2288658/even-realities-g2-smart-glasses-review) | Translation | Controls are erratic and difficult |
-| [TechRadar](https://www.techradar.com/computing/virtual-reality-augmented-reality/even-realities-g2-review) | Teleprompter | Finicky touch operation, limited resolution |
+| Engadget | Translation | Controls are erratic and difficult |
+| TechRadar | Teleprompter | Finicky touch operation, limited resolution |
 
 Both point to the same test for the showroom: spend five minutes on the touch controls, not just on the demo of the display.
 
@@ -44,7 +44,7 @@ Both point to the same test for the showroom: spend five minutes on the touch co
 
 1. **Final price.** Ask for the total with your lenses. The frame price alone says little.
 2. **Official channel.** An import may have no Swiss warranty contact. Ask who accepts the glasses if something breaks.
-3. **Your languages.** Compare them with the [official list](https://support.evenrealities.com/hc/en-us/articles/13755354799247-Language-Support). German (Switzerland) is there as a spoken language, but not for output or two-way translation.
+3. **Your languages.** Compare them with the official list. German (Switzerland) is there as a spoken language, but not for output or two-way translation.
 4. **Your phone.** Translation, captions and the assistant run through the Even app and need internet access.
 5. **Return policy.** It differs from shop to shop. We have no voluntary right of return for a change of mind, and made-to-order lenses are excluded from exchange. Try the glasses on first.
 

@@ -2,7 +2,7 @@
 
 **Short answer:** Camera-free now means two different products. Ray-Ban Meta Audio (from CHF 359) talks to you through speakers and has no display. Even Realities G2 (from CHF 699) shows text in the lens and has no speakers. XREAL One is a third kind, a wearable screen for films and laptops. Choose by how you want to receive information, not by the word "smart".
 
-*Checked on 14 December 2026 against the linked sources. Disclosure: this project is maintained by AI Eyewear in Zurich, an authorised reseller of the Even G2. Written with AI assistance.*
+*Checked on 14 December 2026 against the sources named below. Disclosure: this project is maintained by AI Eyewear in Zurich, an authorised reseller of the Even G2. Written with AI assistance.*
 
 ## The comparison
 
@@ -17,18 +17,18 @@
 | Price in Switzerland | From CHF 359 | From CHF 699 | Varies by shop |
 | Best for | Audio and voice assistant | Reading captions, translation, notes | Watching and working on a big screen |
 
-Sources: [Digitec on Meta Connect 2026](https://www.digitec.ch/de/page/brillen-ohne-kamera-und-ki-fuer-die-hosentasche-das-zeigt-meta-auf-der-connect-43910) for the Meta model, [Even Realities](https://www.evenrealities.com/en-CH/smart-glasses) for the G2, our [open dataset](../data/ai-glasses.csv) for XREAL. The classic Ray-Ban Meta and the Rokid Glasses do have cameras, so they are not listed.
+Sources: Digitec on Meta Connect 2026 for the Meta model, Even Realities for the G2, our [open dataset](../data/ai-glasses.csv) for XREAL. The classic Ray-Ban Meta and the Rokid Glasses do have cameras, so they are not listed.
 
 ![Man wearing rectangular Even G2 glasses that look like ordinary eyewear](https://ai-eyewear.ch/assets/partner/er-g2-getragen.jpg)
 *Even G2, frame B. Image: © Even Realities, not covered by this repository's CC BY licence.*
 
 ## What about Meta Ray-Ban Display?
 
-It has a display, but it also has a camera, and Switzerland was [not among the new markets](https://www.digitec.ch/de/page/brillen-ohne-kamera-und-ki-fuer-die-hosentasche-das-zeigt-meta-auf-der-connect-43910) Meta announced this September. Imported units turn up on marketplaces. Ask who handles the warranty before you pay.
+It has a display, but it also has a camera, and Switzerland was not among the new markets Meta announced this September. Imported units turn up on marketplaces. Ask who handles the warranty before you pay.
 
 ## "No camera" does not mean "no rules"
 
-The Ray-Ban Meta Audio and the Even G2 both have microphones. The [Swiss data protection commissioner](https://www.edoeb.admin.ch/en/smart-devices) says users should make sure that people around them are informed and agree, and that covers microphones as well as cameras. Recording a private conversation you take part in, without the consent of the others, is an offence under [Article 179ter of the Criminal Code](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/en).
+The Ray-Ban Meta Audio and the Even G2 both have microphones. The Swiss data protection commissioner says users should make sure that people around them are informed and agree, and that covers microphones as well as cameras. Recording a private conversation you take part in, without the consent of the others, is an offence under Article 179ter of the Criminal Code.
 
 In practice, one sentence at the start of a meeting does the job: "My glasses show me captions. They have no camera, and a transcript is saved in my app. Is that all right?" If someone says no, switch the function off.
 
@@ -36,8 +36,8 @@ In practice, one sentence at the start of a meeting does the job: "My glasses sh
 
 We sell this product, so here is what independent reviewers criticise:
 
-- [Engadget](https://www.engadget.com/2288658/even-realities-g2-smart-glasses-review) praised the translation but called the controls erratic and difficult.
-- [TechRadar](https://www.techradar.com/computing/virtual-reality-augmented-reality/even-realities-g2-review) also lists finicky touch operation among the drawbacks.
+- Engadget praised the translation but called the controls erratic and difficult.
+- TechRadar also lists finicky touch operation among the drawbacks.
 - There are no speakers. If you want music or calls, the Meta model suits you better and costs about half as much.
 - Translation, captions and the assistant need your phone and an internet connection.
 

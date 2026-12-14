@@ -22,7 +22,7 @@
 4. Toccate **Start**. Sulla lente vedete la traduzione, oppure originale e traduzione insieme.
 5. Se c'è rumore, scegliete prima di iniziare il microfono del telefono, poi appoggiatelo vicino a chi parla.
 
-Le istruzioni complete sono sul [sito di assistenza del produttore](https://support.evenrealities.com/hc/en-us/articles/14273831059983-Translate). Serve una connessione a Internet.
+Le istruzioni complete sono sul sito di assistenza del produttore. Serve una connessione a Internet.
 
 ## Le lingue utili in Svizzera
 
@@ -35,11 +35,11 @@ Le istruzioni complete sono sul [sito di assistenza del produttore](https://supp
 | Tedesco (Svizzera) | Sì | No | No |
 | Romancio | Non in elenco | Non in elenco | No |
 
-Fonte: [elenco ufficiale delle lingue](https://support.evenrealities.com/hc/en-us/articles/13755354799247-Language-Support). Il produttore non specifica quali dialetti svizzeri siano coperti, e nemmeno il dialetto ticinese compare nell'elenco.
+Fonte: elenco ufficiale delle lingue. Il produttore non specifica quali dialetti svizzeri siano coperti, e nemmeno il dialetto ticinese compare nell'elenco.
 
 ## I limiti, prima di spendere
 
-[Pro Audito Svizzera](https://pro-audito.ch/news/fuer-sie-getestet-die-untertitel-brille/) ha provato occhiali con sottotitoli di un modello non indicato nel testo: bene a due, inutilizzabili con molte voci sovrapposte. [Engadget](https://www.engadget.com/2288658/even-realities-g2-smart-glasses-review) ha apprezzato la traduzione degli Even G2, ma ha trovato i comandi difficili da usare. Gli occhiali non hanno altoparlanti, quindi niente musica e niente telefonate.
+Pro Audito Svizzera ha provato occhiali con sottotitoli di un modello non indicato nel testo: bene a due, inutilizzabili con molte voci sovrapposte. Engadget ha apprezzato la traduzione degli Even G2, ma ha trovato i comandi difficili da usare. Gli occhiali non hanno altoparlanti, quindi niente musica e niente telefonate.
 
 Per un contratto, una diagnosi o un'udienza serve un interprete. La traduzione automatica sbaglia, e in quei casi un errore costa caro.
 
@@ -60,10 +60,10 @@ IVA e consegna in Svizzera e Liechtenstein comprese.
 Sulla lente no. Può leggerla sul vostro telefono, se volete mostrargliela.
 
 **Devo avvisare che li sto usando?**
-Sì. L'[Incaricato federale della protezione dei dati](https://www.edoeb.admin.ch/it/dispositivi-intelligenti) scrive che dovete assicurarvi che le persone siano informate e d'accordo. Le sessioni di traduzione vengono salvate nell'app.
+Sì. L'Incaricato federale della protezione dei dati scrive che dovete assicurarvi che le persone siano informate e d'accordo. Le sessioni di traduzione vengono salvate nell'app.
 
 **Posso provarli?**
-Sì, a Zurigo, gratis e su appuntamento. Per una consulenza in italiano scriveteci prima, così fissiamo l'orario giusto.
+Sì, a Zurigo, gratis e su appuntamento. La consulenza è possibile anche in italiano.
 
 ## Provateli con la vostra voce
 
