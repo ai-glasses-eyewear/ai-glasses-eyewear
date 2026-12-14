@@ -98,6 +98,16 @@ Updated as sources change, and versioned with [semantic versioning](CHANGELOG.md
 
 Corrections and new **sourced** figures are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) and the issue forms. The one rule: **every value needs a citation; unknown values stay `null`.**
 
+## Buyer guides
+
+Plain-language answers for buyers in Switzerland, with sources, limits and competing products: **[all guides](guides/README.md)**
+
+- [Welche KI-Brille versteht Schweizerdeutsch?](guides/ki-brille-schweizerdeutsch.md) (DE)
+- [Brille mit Untertiteln für Schwerhörige](guides/brille-mit-untertiteln-schwerhoerige.md) (DE)
+- [Smart glasses without a camera in Switzerland](guides/smart-glasses-without-camera-switzerland.md) (EN)
+- [Lunettes connectées sans caméra en Suisse](guides/lunettes-connectees-sans-camera-suisse.md) (FR)
+- [Occhiali smart con sottotitoli e traduzione in Svizzera](guides/occhiali-smart-sottotitoli-traduzione-svizzera.md) (IT)
+
 ## Citation
 
 A machine-readable [`CITATION.cff`](CITATION.cff) is included (GitHub shows a "Cite this repository" button). Preferred citation:
@@ -119,8 +129,8 @@ See [`CHANGELOG.md`](CHANGELOG.md) and [`ROADMAP.md`](ROADMAP.md).
 
 ## About & disclosure
 
-Maintained by **AI-Eyewear**, operated by Podomedics (Zeltweg 74, 8032 Zürich, Switzerland). AI-Eyewear is an **authorized reseller of the Even Realities Even G2 in Switzerland** — this is disclosed openly. The reseller relationship gives the Even G2 **no advantage** in this dataset: it is recorded on the same basis as every other product, and where its data is unknown it is marked `null` like any other. AI-Eyewear is independent of the other manufacturers listed and does not make their products.
+Maintained by **AI-Eyewear**, operated by AI Eyewear Schweiz KlG (CHE-329.353.018, Zeltweg 74, 8032 Zürich, Switzerland). AI-Eyewear is an **authorized reseller of the Even Realities Even G2 in Switzerland** — this is disclosed openly. The reseller relationship gives the Even G2 **no advantage** in this dataset: it is recorded on the same basis as every other product, and where its data is unknown it is marked `null` like any other. AI-Eyewear is independent of the other manufacturers listed and does not make their products.
 
 Canonical, human-readable database: **[ai-eyewear.ch/datenbank](https://ai-eyewear.ch/datenbank/)** · methodology: [AI Eyewear Score](https://ai-eyewear.ch/ai-eyewear-score/).
 
-**Contact:** sales@ai-eyewear.ch · +41 78 422 46 73.
+**Contact:** sales@ai-eyewear.ch · +41 78 234 41 77.

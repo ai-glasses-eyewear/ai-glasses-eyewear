@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The dataset uses [semantic versioning](https://semver.org/): PATCH for corrections, MINOR for added products/fields, MAJOR for breaking schema changes. The dataset `version` and the `schema_version` are tracked independently.
 
+## Documentation — 2026-12-14
+
+No change to the dataset or the schema.
+
+### Added
+- **Buyer guides** — `guides/`: five sourced guides for Switzerland (DE ×2, EN, FR, IT).
+
+### Changed
+- Company name and phone number in `README.md`, `PRESS.md` and `docs/organization-profile.md`.
+
 ## [1.1.0] — 2026-07-20
 
 Currency update: added the current Brilliant Labs flagship and reclassified its predecessor. Schema unchanged (2.0.0).

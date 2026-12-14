@@ -1,0 +1,19 @@
+# Buyer guides: AI and smart glasses in Switzerland
+
+Five independent questions, five answers. Each guide names its sources, its limits and the cases where you should not buy. They are written separately for each language, not translated from one another.
+
+| Guide | Language | The question it answers | Checked |
+|---|---|---|---|
+| [Welche KI-Brille versteht Schweizerdeutsch?](ki-brille-schweizerdeutsch.md) | Deutsch | What the official language list says, what tests show, how to check your own dialect | 14 Dec 2026 |
+| [Brille mit Untertiteln für Schwerhörige](brille-mit-untertiteln-schwerhoerige.md) | Deutsch | When captions in the lens help, when they fail, seven points to check before buying | 14 Dec 2026 |
+| [Smart glasses without a camera in Switzerland](smart-glasses-without-camera-switzerland.md) | English | Ray-Ban Meta Audio, Even G2 and XREAL One compared | 14 Dec 2026 |
+| [Lunettes connectées sans caméra en Suisse](lunettes-connectees-sans-camera-suisse.md) | Français | Écouter ou lire : which kind fits which situation | 14 Dec 2026 |
+| [Occhiali smart con sottotitoli e traduzione](occhiali-smart-sottotitoli-traduzione-svizzera.md) | Italiano | How reading a translation works in practice, languages, limits, prices | 14 Dec 2026 |
+
+## Who writes this
+
+The guides are maintained by **AI Eyewear Schweiz KlG** (CHE-329.353.018), Zeltweg 74, 8032 Zurich. AI Eyewear is an independent, authorised reseller of Even Realities glasses, not the manufacturer, and it earns money when you buy from it. That is why every guide lists competing products and weaknesses. The texts are written with AI assistance and checked against the linked sources.
+
+Text: [CC BY 4.0](../LICENSE-DATA). Product images: © Even Realities, excluded from that licence.
+
+Found a mistake? [Tell us](../CONTRIBUTING.md), with a source if you have one.

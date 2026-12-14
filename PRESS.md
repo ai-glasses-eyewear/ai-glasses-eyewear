@@ -35,11 +35,11 @@ A machine-readable `CITATION.cff` is included.
 
 ## About AI-Eyewear
 
-AI-Eyewear is operated by Podomedics (Zeltweg 74, 8032 Zürich, Switzerland) and is an authorized reseller of the Even Realities **Even G2** in Switzerland. This is disclosed: the Even G2 is recorded on the same basis as every other product, and AI-Eyewear is independent of the other manufacturers and does not make their products.
+AI-Eyewear is operated by AI Eyewear Schweiz KlG (CHE-329.353.018, Zeltweg 74, 8032 Zürich, Switzerland) and is an authorized reseller of the Even Realities **Even G2** in Switzerland. This is disclosed: the Even G2 is recorded on the same basis as every other product, and AI-Eyewear is independent of the other manufacturers and does not make their products.
 
 ## Media contact
 
-Email: sales@ai-eyewear.ch · Phone: +41 78 422 46 73
+Email: sales@ai-eyewear.ch · Phone: +41 78 234 41 77
 
 ## Downloads
 

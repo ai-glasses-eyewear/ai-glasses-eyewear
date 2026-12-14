@@ -43,5 +43,5 @@ products described in the database.
 
 - Website: https://ai-eyewear.ch/
 - Email: sales@ai-eyewear.ch
-- Phone: +41 78 422 46 73
+- Phone: +41 78 234 41 77
 - Address: Zeltweg 74, 8032 Zürich, Switzerland
