@@ -4,6 +4,9 @@
 
 *Geprüft am 14. Dezember 2026. Offenlegung: Dieses Projekt wird von AI Eyewear in Zürich gepflegt, einem autorisierten Händler der Even G2. Text mit KI-Unterstützung verfasst. Keine medizinische Beratung.*
 
+![Zwei Personen mit Even G2 im Gespräch an einem Tisch](https://ai-eyewear.ch/assets/partner/er-paar-arbeit.jpg)
+*Im Gespräch zu zweit funktionieren Untertitel am besten. Bild: © Even Realities, nicht Teil der CC-BY-Lizenz.*
+
 ## Was eine Untertitel-Brille tut
 
 Mikrofone nehmen Sprache auf, ein Dienst wandelt sie in Text um, der Text erscheint im Brillenglas. Verstärkt wird nichts. Genau darin liegt der Unterschied zum Hörgerät und auch zu Hörbrillen mit Lautsprechern wie Nuance Audio, die den Ton lauter machen, aber keinen Text zeigen.

@@ -7,7 +7,7 @@ All notable changes are documented here. The dataset uses [semantic versioning](
 No change to the dataset or the schema.
 
 ### Added
-- **Buyer guides** — `guides/`: five sourced guides for Switzerland (DE ×2, EN, FR, IT).
+- **Buyer guides** — `guides/`: seven sourced guides for Switzerland (DE ×3, EN ×2, FR, IT).
 
 ### Changed
 - Company name and phone number in `README.md`, `PRESS.md` and `docs/organization-profile.md`.

@@ -1,12 +1,14 @@
 # Buyer guides: AI and smart glasses in Switzerland
 
-Five independent questions, five answers. Each guide names its sources, its limits and the cases where you should not buy. They are written separately for each language, not translated from one another.
+One question per guide. Each guide names its sources, its limits and the cases where you should not buy. They are written separately for each language, not translated from one another.
 
 | Guide | Language | The question it answers | Checked |
 |---|---|---|---|
 | [Welche KI-Brille versteht Schweizerdeutsch?](ki-brille-schweizerdeutsch.md) | Deutsch | What the official language list says, what tests show, how to check your own dialect | 14 Dec 2026 |
 | [Brille mit Untertiteln für Schwerhörige](brille-mit-untertiteln-schwerhoerige.md) | Deutsch | When captions in the lens help, when they fail, seven points to check before buying | 14 Dec 2026 |
 | [Smart glasses without a camera in Switzerland](smart-glasses-without-camera-switzerland.md) | English | Ray-Ban Meta Audio, Even G2 and XREAL One compared | 14 Dec 2026 |
+| [Smarte Brille mit Sehstärke](smarte-brille-mit-sehstaerke-schweiz.md) | Deutsch | Prices with lenses, progressive lenses, seven questions for any shop | 14 Dec 2026 |
+| [Even Realities G2 in Switzerland](even-realities-g2-switzerland.md) | English | Price, reviews, five checks before you buy | 14 Dec 2026 |
 | [Lunettes connectées sans caméra en Suisse](lunettes-connectees-sans-camera-suisse.md) | Français | Écouter ou lire : which kind fits which situation | 14 Dec 2026 |
 | [Occhiali smart con sottotitoli e traduzione](occhiali-smart-sottotitoli-traduzione-svizzera.md) | Italiano | How reading a translation works in practice, languages, limits, prices | 14 Dec 2026 |
 

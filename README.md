@@ -105,6 +105,8 @@ Plain-language answers for buyers in Switzerland, with sources, limits and compe
 - [Welche KI-Brille versteht Schweizerdeutsch?](guides/ki-brille-schweizerdeutsch.md) (DE)
 - [Brille mit Untertiteln für Schwerhörige](guides/brille-mit-untertiteln-schwerhoerige.md) (DE)
 - [Smart glasses without a camera in Switzerland](guides/smart-glasses-without-camera-switzerland.md) (EN)
+- [Smarte Brille mit Sehstärke: Preise und Gleitsicht](guides/smarte-brille-mit-sehstaerke-schweiz.md) (DE)
+- [Even Realities G2 in Switzerland](guides/even-realities-g2-switzerland.md) (EN)
 - [Lunettes connectées sans caméra en Suisse](guides/lunettes-connectees-sans-camera-suisse.md) (FR)
 - [Occhiali smart con sottotitoli e traduzione in Svizzera](guides/occhiali-smart-sottotitoli-traduzione-svizzera.md) (IT)
 

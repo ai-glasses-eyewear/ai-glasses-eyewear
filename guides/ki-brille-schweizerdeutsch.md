@@ -5,7 +5,7 @@
 *Geprüft am 14. Dezember 2026 anhand der unten verlinkten Quellen. Offenlegung: Dieses Projekt wird von AI Eyewear in Zürich gepflegt, einem autorisierten Händler der Even G2. Text mit KI-Unterstützung verfasst.*
 
 ![Zwei Personen im Gespräch, im Sichtfeld erscheint grüner Text](https://ai-eyewear.ch/assets/partner/er-hud-gespraech.jpg)
-*So stellt der Hersteller die Anzeige im Gespräch dar. Den Text sieht nur, wer die Brille trägt. Bild: © Even Realities, nicht Teil der CC-BY-Lizenz.*
+*Herstellerbild: Notizen im Sichtfeld während eines Gesprächs. Den Text sieht nur, wer die Brille trägt. Bild: © Even Realities, nicht Teil der CC-BY-Lizenz.*
 
 ## Was der Hersteller offiziell angibt
 
